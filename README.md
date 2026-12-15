@@ -1,5 +1,5 @@
 # Tech Jobs Aggregator
 
-Automated job listings for DC and SF (Last 7 days). Last updated: 2026-12-14 00:26:41 UTC
+Automated job listings for DC and SF (Last 7 days). Last updated: 2026-12-15 06:01:05 UTC
 
 No jobs found in the last run.
